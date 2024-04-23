@@ -23,6 +23,6 @@
 
 * [Diagrama de secuencias](https://github.com/fdavidparra07/Proyecto_Campeonato/wiki/diagrama-de-secuencias)
 
-* [Diagrama de entidades relación](https://github.com/fdavidparra07/Proyecto_Campeonato/wiki/diagrama-de-modelo-entidad-relación)
+* [Diagrama de entidades relación](https://github.com/fdavidparra07/Proyecto_Campeonato/wiki/Diagrama-de-modelo-Entidad-‐-Relacion)
 
 ***
