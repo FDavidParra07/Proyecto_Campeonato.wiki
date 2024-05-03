@@ -4,7 +4,7 @@
 
 * [Modelo conceptual](https://github.com/fdavidparra07/Proyecto_Campeonato/wiki/Modelo-Conceptual)
 
-* Flujo de trabajo
+*[ Flujo de trabajo](https://github.com/fdavidparra07/Proyecto_Campeonato/wiki/flujo-de-trabajo)
 
 ***
 
